@@ -26,13 +26,13 @@
 
 - Secret chats cannot receive messages
 - Secret chats "hole in seq"
-		
+
  
 ### Unknown cause / Requires research
 
 - Account disconnects
 - Some chats do not exist / joining INVALID_PEER_ID
-
+- Contact without name/username just phone number causes crash [#349](https://github.com/majn/telegram-purple/issues/349)
 
 ## FEATURES ordered by effort:
  
