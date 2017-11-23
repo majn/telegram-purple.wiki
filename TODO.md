@@ -1,20 +1,18 @@
 ## BUGS (Ordered by estimated effort):
-	
+
+
 ### Low:
 
 - ~~HTML shows up escaped in secret chat~~ [#430](https://github.com/majn/telegram-purple/issues/430)
 - Windows file/media links broken [#414](https://github.com/majn/telegram-purple/issues/414)
 - Provide error message when user_info cannot be fetched [#401](https://github.com/majn/telegram-purple/issues/401)
-	
+
 
 ### Intermediate:
 
-- Supergroups not syncing [#410](https://github.com/majn/telegram-purple/issues/410)
-- Sessions still not refreshed (despite implemented) [#419](https://github.com/majn/telegram-purple/issues/419)
-- User status not updated correctly [#379](https://github.com/majn/telegram-purple/issues/379)
-- "Foreign" users moved back to "Telegram" [#373](https://github.com/majn/telegram-purple/issues/373)
-- Line-breaks not preserved in pidgin history [#362](https://github.com/majn/telegram-purple/issues/362)
+- User status with ``fuzzy'' value not updated correctly [#379](https://github.com/majn/telegram-purple/issues/379)
 - Deleting contacts re-appear after restart [#369](https://github.com/majn/telegram-purple/issues/369)
+
 
 ### High:
 
@@ -24,25 +22,30 @@
 		
 ### Very High:
 
-- Secret chats cannot receive messages
-- Secret chats "hole in seq"
+- Secret chats "hole in seq", i.e. guarantee correct secret message order and ``restore'' from swaps during transport
+
 
  
 ### Unknown cause / Requires research
 
+- Line-breaks not preserved in pidgin history [#362](https://github.com/majn/telegram-purple/issues/362)
+- "Foreign" users moved back to "Telegram" [#373](https://github.com/majn/telegram-purple/issues/373)
+- Sessions still not refreshed (despite implemented) [#419](https://github.com/majn/telegram-purple/issues/419)
+- Supergroups not syncing [#410](https://github.com/majn/telegram-purple/issues/410)
 - Account disconnects
 - Some chats do not exist / joining INVALID_PEER_ID
 - Contact without name/username just phone number causes crash [#349](https://github.com/majn/telegram-purple/issues/349)
+- Secret chats cannot receive messages
 
 ## FEATURES ordered by effort:
  
 ### Low:
 
-- Support "FOREIGN" message flag for future pidgin versions
+- Support "PURPLE_MESSAGE_REMOTE_SEND" message flag for libpurple >= 2.12.0 [#382](https://github.com/majn/telegram-purple/issues/382)
  
 ### Intermediate:
 
-- Support adding users by @username
+- Support adding users by @username 
 - Handle new invite link format https://github.com/majn/telegram-purple/issues/357
 - Support global user search
 
