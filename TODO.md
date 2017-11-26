@@ -6,7 +6,7 @@
 - ~~HTML shows up escaped in secret chat~~ [#430](https://github.com/majn/telegram-purple/issues/430)
 - Windows file/media links broken [#414](https://github.com/majn/telegram-purple/issues/414)
 - Provide error message when user_info cannot be fetched [#401](https://github.com/majn/telegram-purple/issues/401)
-
+- Line-breaks not preserved in pidgin history [#362](https://github.com/majn/telegram-purple/issues/362)
 
 ### Intermediate:
 
@@ -28,7 +28,6 @@
  
 ### Unknown cause / Requires research
 
-- Line-breaks not preserved in pidgin history [#362](https://github.com/majn/telegram-purple/issues/362)
 - "Foreign" users moved back to "Telegram" [#373](https://github.com/majn/telegram-purple/issues/373)
 - Sessions still not refreshed (despite implemented) [#419](https://github.com/majn/telegram-purple/issues/419)
 - Supergroups not syncing [#410](https://github.com/majn/telegram-purple/issues/410)
@@ -54,7 +53,6 @@
 
 - Support for sending "Stickers"
 - Support for fetching past history on first login
-
 
  
  
